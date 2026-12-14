@@ -1,4 +1,4 @@
-#!/usr/bin/python3
+#!/usr/bin/env python3
 """Módulo que define una clase Square con posición y representación str."""
 
 
